@@ -1,0 +1,11 @@
+{
+  "name": "Haven",
+  "short_name": "Haven",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EDF1EC",
+  "theme_color": "#EDF1EC",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
